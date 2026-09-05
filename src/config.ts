@@ -160,7 +160,11 @@ export const defaultConfig: Config = {
 		 * @type {String[]|Object}
 		 */
 		searchPaths: {
-			darwin: ['/Library/Java/JavaVirtualMachines', '/System/Library/Java/JavaVirtualMachines'],
+			darwin: [
+				'/Library/Java/JavaVirtualMachines',
+				'/opt/homebrew/opt',
+				'/System/Library/Java/JavaVirtualMachines',
+			],
 			linux: ['/usr/lib/jvm/default', '/usr/lib/jvm', '~/opt/java'],
 			win32: ['%ProgramFiles%\\Java', '%ProgramFiles(x86)%\\Java', '~\\Java'],
 		},
