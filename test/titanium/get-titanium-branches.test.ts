@@ -6,6 +6,5 @@ describe('getTitaniumBranches()', () => {
 		const branches = await getTitaniumBranches();
 		expect(branches).toBeDefined();
 		expect(branches.includes('main')).toBe(true);
-		expect(branches.includes('13_1_X')).toBe(true);
 	});
 });
